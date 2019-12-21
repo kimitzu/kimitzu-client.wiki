@@ -1,5 +1,6 @@
 ### Welcome to Kimitzu! 
 
+1. 
 1. [How to modify this wiki](#How-to-modify-this-wiki)
 1. [Mission](#mission)
 1. [Principles](#principles)
@@ -8,7 +9,7 @@
 1. [Installation](#installation)
 1. [Tutorials](#tutorials)
 1. [Videos](#videos)
-1. [FAQ](#aq)
+1. [FAQ](#faq)
 1. [Contribute](#contribute)
 1. [Funding](#funding)
 
