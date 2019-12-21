@@ -79,9 +79,7 @@ The Kimitzu project follows the [Collective Code Construction Contract](https://
 
 ### Installation
 
-1. [Windows](Windows)
-1. [Linux](Linux)
-1. [Mac OS X](Installation_Mac_OS_X)
+Kimitzu currently supports desktop clients for Windows, Mac, and Linux.  [Download the latest releases here.](https://github.com/kimitzu/kimitzu-client/releases)
 
 ### How to contribute
 
