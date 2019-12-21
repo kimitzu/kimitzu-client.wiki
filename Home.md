@@ -22,7 +22,7 @@
 
 Kimitzu's mission is to create free marketplace for services.  Free, in this case, means:
 
-free from censorship
+* free from censorship
 * free from spying  
 * freedom to run, view, modify, and share the code (the [Four Freedoms](https://www.gnu.org/philosophy/free-sw.en.html))
 
@@ -77,7 +77,7 @@ In order to ensure that the Kimitzu community has those properties, we encourage
 
 
 ### Rules
-The Kimitzu project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract. The only difference so far is that the Kimitzu project is currently licensed under the MIT License instead of the Mozilla V2 license.  
+The Kimitzu project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract.  [OpenBazaar](https://www.openbazaar.org) derived code is licensed under the MIT License, while the Kimitzu code is licensed under Mozilla V2 license.  
 
 ### Team
 
@@ -118,19 +118,18 @@ The Kimitzu project welcomes contributions from others.
 
 1. Donate money to support development. 
 1. Recruit other donors. 
-1. Make connections between developers, marketers, and other adviosrs who can help the project. 
+1. Make connections between developers, marketers, and other advisors who can help the project. 
 
 ### FAQ
 
 1. Why would I want to use Kimitzu for my store?
 
-Unlike services like uwork or freelancer.com, the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Dajli network.    
+Unlike services like [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Kimitzu network.    
 
 1. How do I set up a store? 
 
 1. How do I find people offering the services I want? 
 
-1. How does the Kimitzu project intended to make money to support itself? 
+1. How does the Kimitzu project make money to support itself? 
 
-
-
+Currently, the Kimitzu project is funded by philanthropic donations.  However, at some point in the future, we may offer hosting services, advertising, or other paid services in order to fund ongoing development. 
