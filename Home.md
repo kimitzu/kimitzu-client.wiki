@@ -1,31 +1,26 @@
 ### Welcome to Kimitzu! 
 
-1. 
-1. [How to modify this wiki](#How-to-modify-this-wiki)
-1. [Mission](#mission)
+1. [How Kimitzu can help you](#How-Kimitzu-can-help-you)
 1. [Principles](#principles)
 1. [Rules](#rules)
 1. [Team](#team)
 1. [Installation](#installation)
 1. [Tutorials](#tutorials)
 1. [Videos](#videos)
-1. [FAQ](#faq)
 1. [Contribute](#contribute)
 1. [Funding](#funding)
+1. [How to modify this wiki](#How-to-modify-this-wiki)
+1. [FAQ](#faq)
 
-### How to modify this wiki
+### How Kimitzu can help you
 
-* This wiki uses the [Github flavor of Markdown](../adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Please continue to use this style unless there's a compelling reason to use something else. 
-* Please use [link anchors](https://gist.github.com/asabaylus/3071099) to link to text on the same page. 
-* Please use [relative links](https://github.blog/2013-01-31-relative-links-in-markup-files/) to link to other pages in this wiki.* Please 
+Kimitzu is an app intended to create a free, two way marketplace for freelance service providers.  Our goal is to help freelancers and their customers to find each other, manage payments, and incentivize good behavior on both sides of a transaction.  Imagine [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), but free of:
 
-### Mission
+* censorship
+* spying
+* micromanagement
 
-Kimitzu's mission is to create free marketplace for services.  Free, in this case, means:
-
-* free from censorship
-* free from spying  
-* freedom to run, view, modify, and share the code (the [Four Freedoms](https://www.gnu.org/philosophy/free-sw.en.html))
+Don't like how we do things?  As open source software licensed, Kimitzu provides the freedom to run, view, modify, and share the code (the [Four Freedoms](https://www.gnu.org/philosophy/free-sw.en.html))
 
 There are also currently no fees.  However, we may introduce some kind of fees in the future so as to finance the ongoing development and maintenance of the software.  If we do introduce such fees in the future, it will be with plenty of warning.   
 
@@ -33,7 +28,7 @@ The Kimitzu project also aspires to treat our users, developers, and other commu
 
 * strong security
 * beautiful UI 
-* open source license ([MIT License](https://tldrlegal.com/license/mit-license))
+* open source license 
 * meritocratic reward / governance structure
 * decentralized control 
 * no ["dark" design patterns](https://www.darkpatterns.org/types-of-dark-pattern)
@@ -78,7 +73,7 @@ In order to ensure that the Kimitzu community has those properties, we encourage
 
 
 ### Rules
-The Kimitzu project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract.  [OpenBazaar](https://www.openbazaar.org) derived code is licensed under the MIT License, while the Kimitzu code is licensed under Mozilla V2 license.  
+The Kimitzu project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract.  [OpenBazaar](https://www.openbazaar.org) derived code is licensed under the ([MIT License](https://tldrlegal.com/license/mit-license)), while the Kimitzu code is licensed under [Mozilla V2 license](https://www.mozilla.org/en-US/MPL/2.0/).  
 
 ### Team
 
@@ -121,14 +116,21 @@ The Kimitzu project welcomes contributions from others.
 1. Recruit other donors. 
 1. Make connections between developers, marketers, and other advisors who can help the project. 
 
+### How to modify this wiki
+
+* This wiki uses the [Github flavor of Markdown](../adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Please continue to use this style unless there's a compelling reason to use something else. 
+* Please use [link anchors](https://gist.github.com/asabaylus/3071099) to link to text on the same page. 
+* Please use [relative links](https://github.blog/2013-01-31-relative-links-in-markup-files/) to link to other pages in this wiki.* Please 
+
+
 ### FAQ
 
-1. Why would I want to use Kimitzu for my store?
+1. Why would I want to use Kimitzu for my store?  
   Unlike services like [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Kimitzu network.    
 
 1. How do I set up a store? 
 
 1. How do I find people offering the services I want? 
 
-1. How does the Kimitzu project make money to support itself?
+1. How does the Kimitzu project make money to support itself?  
   Currently, the Kimitzu project is funded by philanthropic donations.  However, at some point in the future, we may offer hosting services, advertising, or other paid services in order to fund ongoing development. 
