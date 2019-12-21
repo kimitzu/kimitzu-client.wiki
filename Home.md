@@ -124,7 +124,7 @@ The Kimitzu project welcomes contributions from others.
 
 1. Why would I want to use Kimitzu for my store?
 
- Unlike services like [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Kimitzu network.    
+  Unlike services like [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Kimitzu network.    
 
 1. How do I set up a store? 
 
@@ -132,4 +132,4 @@ The Kimitzu project welcomes contributions from others.
 
 1. How does the Kimitzu project make money to support itself? 
 
- Currently, the Kimitzu project is funded by philanthropic donations.  However, at some point in the future, we may offer hosting services, advertising, or other paid services in order to fund ongoing development. 
+  Currently, the Kimitzu project is funded by philanthropic donations.  However, at some point in the future, we may offer hosting services, advertising, or other paid services in order to fund ongoing development. 
