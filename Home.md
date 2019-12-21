@@ -1,4 +1,4 @@
-### Welcome to Djali! 
+### Welcome to Kimitzu! 
 
 1. [How to modify this wiki](#How-to-modify-this-wiki)
 1. [Mission](#mission)
@@ -20,7 +20,7 @@
 
 ### Mission
 
-Djali's mission is to create free marketplace for services.  Free, in this case, means:
+Kimitzu's mission is to create free marketplace for services.  Free, in this case, means:
 
 free from censorship
 * free from spying  
@@ -28,7 +28,7 @@ free from censorship
 
 There are also currently no fees.  However, we may introduce some kind of fees in the future so as to finance the ongoing development and maintenance of the software.  If we do introduce such fees in the future, it will be with plenty of warning.   
 
-The Djali project also aspires to treat our users, developers, and other community members well at all times.  For us, that means:   
+The Kimitzu project also aspires to treat our users, developers, and other community members well at all times.  For us, that means:   
 
 * strong security
 * beautiful UI 
@@ -42,7 +42,7 @@ It's our philosophy that if we a) treat everyone well b) implement good processe
 
 ### Principles
 
-The Djali project follows the principles set out by [Pieter Hintjens](https://en.wikipedia.org/wiki/Pieter_Hintjens) for creating [robust, healthy software communities](https://hintjens.gitbooks.io/social-architecture/content/chapter1.html).  
+The Kimitzu project follows the principles set out by [Pieter Hintjens](https://en.wikipedia.org/wiki/Pieter_Hintjens) for creating [robust, healthy software communities](https://hintjens.gitbooks.io/social-architecture/content/chapter1.html).  
 
 According to Hintjens, healthy online communities have the following properties:  
 
@@ -67,17 +67,17 @@ According to Hintjens, healthy online communities have the following properties:
 * Minimalism -- how much excess work the group does
 * Sane funding -- how the group survives economically 
 
-In order to ensure that the Djali community has those properties, we encourage and/or enforce the following practices: 
+In order to ensure that the Kimitzu community has those properties, we encourage and/or enforce the following practices: 
 
-* We eat our own dog food --  All major contributors to Djali are expected to use Djali for their own services. 
+* We eat our own dog food --  All major contributors to Kimitzu are expected to use Kimitzu for their own services. 
 * Practice and repeat. -- It's difficult to know what will and won't prove valuable to users.  Therefore contributors are encouraged to start projects and try them out, without fear of failure.   
 * Do first-line support. -- All contributors are expected to be friendly and helpful to newcomers at all times.  
-* Release early, release often. -- Djali is an open project, and we welcome critical feedback as early as possible. Every Djali patch will be released as it happens.
+* Release early, release often. -- Kimitzu is an open project, and we welcome critical feedback as early as possible. Every Kimitzu patch will be released as it happens.
 * Learn and teach all the time. --  Teaching gives you perspective, and learning lets you pick up new tools over time.  
 
 
 ### Rules
-The Djali project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract. The only difference so far is that the Djali project is currently licensed under the MIT License instead of the Mozilla V2 license.  
+The Kimitzu project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract. The only difference so far is that the Kimitzu project is currently licensed under the MIT License instead of the Mozilla V2 license.  
 
 ### Team
 
@@ -89,7 +89,7 @@ The Djali project follows the [Collective Code Construction Contract](https://rf
 
 ### How to contribute
 
-The djali project welcomes contributions from others. 
+The Kimitzu project welcomes contributions from others. 
 
 1. [User](#user)
 1. [Developer](#developer) 
@@ -99,7 +99,7 @@ The djali project welcomes contributions from others.
 ### User
 
 1. Download and use the software to market your own services. 
-1. Invite others to use Djali.
+1. Invite others to use Kimitzu.
 1. Write tutorials.
 1. Create video tutorials. 
 1. Add to this wiki.
@@ -122,14 +122,15 @@ The djali project welcomes contributions from others.
 
 ### FAQ
 
-1. Why would I want to use Djali for my store?
+1. Why would I want to use Kimitzu for my store?
 
-Unlike services like uwork or freelancer.com, the Djali app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Djali developers can stop you from selling on the Dajli network.    
+Unlike services like uwork or freelancer.com, the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Dajli network.    
 
 1. How do I set up a store? 
 
 1. How do I find people offering the services I want? 
 
-1. How does the Djali project intended to make money to support itself? 
+1. How does the Kimitzu project intended to make money to support itself? 
+
 
 
