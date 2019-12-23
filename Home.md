@@ -123,6 +123,7 @@ The Kimitzu project welcomes contributions from others.
 
 ### FAQ
 1.  What are the minimum requirements to run the software?  
+ 
  RAM: 4GB  
  Disk Space: 15 GB  
  CPU: Intel Pentium 4 2.00GHz  
@@ -131,7 +132,8 @@ The Kimitzu project welcomes contributions from others.
 1. Why would I want to use Kimitzu for my store?  
   Unlike services like [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Kimitzu network.    
 
-1.  
+1.  How does the ratings system work?  
+ The current ratings system being used in OpenBazaar is not immutable--vendors can alter or delete bad ratings.  Kimitzu tackles this by maintaining a separate p2p network which maintains a list of broadcasted ratings.  See this page for more detail about the ratings protocol.   
 
 1. How do I set up a store? 
 
