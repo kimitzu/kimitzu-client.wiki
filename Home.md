@@ -118,13 +118,20 @@ The Kimitzu project welcomes contributions from others.
 
 * This wiki uses the [Github flavor of Markdown](../adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Please continue to use this style unless there's a compelling reason to use something else. 
 * Please use [link anchors](https://gist.github.com/asabaylus/3071099) to link to text on the same page. 
-* Please use [relative links](https://github.blog/2013-01-31-relative-links-in-markup-files/) to link to other pages in this wiki.* Please 
+* Please use [relative links](https://github.blog/2013-01-31-relative-links-in-markup-files/) to link to other pages in this wiki. 
 
 
 ### FAQ
+1.  What are the minimum requirements to run the software?  
+ RAM: 4GB  
+ Disk Space: 15 GB  
+ CPU: Intel Pentium 4 2.00GHz  
+ OS: Windows 7, macOS 10.10, Ubuntu 12.04/Fedora 21/Debian 8  
 
 1. Why would I want to use Kimitzu for my store?  
   Unlike services like [Upwork](https://www.upwork.com/) or [freelancer.com](https://www.freelancer.com/), the Kimitzu app is decentralized.  Thus, there is no middleman between you and your clients.  You can charge as much or as little as you want, offer whatever terms you want, and offer whatever services you want.  Not even the Kimitzu developers can stop you from selling on the Kimitzu network.    
+
+1.  
 
 1. How do I set up a store? 
 
