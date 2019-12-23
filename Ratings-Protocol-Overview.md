@@ -1,6 +1,5 @@
-How does the ratings system work?  
- The current ratings system being used in OpenBazaar is not immutable--vendors can alter or delete bad ratings.  Kimitzu tackles this by maintaining a separate p2p network which maintains a list of broadcasted ratings.  See this page for more detail about the ratings protocol.   
-
+## How does the ratings system work?  
+ The current ratings system being used in OpenBazaar is not immutable--vendors can alter or delete bad ratings.  Kimitzu tackles this by maintaining a separate p2p network which maintains a list of broadcasted ratings.
  ## Broadcasting Ratings
 
  At any point in the transaction, a seller or buyer can broadcast a rating to the network with the following information attached
