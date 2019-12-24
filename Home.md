@@ -75,8 +75,6 @@ In order to ensure that the Kimitzu community has those properties, we encourage
 ### Rules
 The Kimitzu project follows the [Collective Code Construction Contract](https://rfc.zeromq.org/spec:42/C4/), also known as the C4 Contract.  [OpenBazaar](https://www.openbazaar.org) derived code is licensed under the ([MIT License](https://tldrlegal.com/license/mit-license)), while the Kimitzu code is licensed under [Mozilla V2 license](https://www.mozilla.org/en-US/MPL/2.0/).  
 
-### Team
-
 ### Installation
 
 Kimitzu currently supports desktop clients for Windows, Mac, and Linux.  [Download the latest releases here.](https://github.com/kimitzu/kimitzu-client/releases)
@@ -122,7 +120,7 @@ The Kimitzu project welcomes contributions from others.
 
 
 ### FAQ
-1.  What are the minimum requirements to run the software?\
+1.  What are the minimum requirements to run Kimitzu?\
  \
  RAM: 4GB  
  Disk Space: 15 GB  
@@ -136,10 +134,6 @@ The Kimitzu project welcomes contributions from others.
 1.  How does the ratings system work?\
  \
  The current ratings system being used in OpenBazaar is not immutable--vendors can alter or delete bad ratings.  Kimitzu tackles this by maintaining a separate p2p network which maintains a list of broadcasted ratings.  See the [Ratings Protocol Overview](Ratings-Protocol-Overview) for more detail about the ratings protocol.   
-
-1. How do I set up a store? 
-
-1. How do I find people offering the services I want? 
 
 1. How does the Kimitzu project make money to support itself?\
  \
