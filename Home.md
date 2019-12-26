@@ -137,13 +137,6 @@ The Kimitzu project welcomes contributions from others.
  \
  The current ratings system being used in OpenBazaar is not immutable--vendors can alter or delete bad ratings.  Kimitzu tackles this by maintaining a separate p2p network which maintains a list of broadcasted ratings.  See the [Ratings Protocol Overview](../Ratings-Protocol-Overview) for more detail about the ratings protocol.   
 
-1. How do I set up a store?\
- \
- 1. Download the installer for your operating system. 
- 2. Install the software. 
- 
-
-1. How do I find people offering the services I want? 
 
 1. How does the Kimitzu project make money to support itself?\
  \
